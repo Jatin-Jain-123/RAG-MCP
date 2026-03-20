@@ -1,1 +1,1 @@
-# rag-for-beginners
+# Basic RAG Architecture
